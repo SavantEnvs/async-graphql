@@ -1,0 +1,1 @@
+{ items(n: 2) { id score color } echo(s: "x") color(c: GREEN) }

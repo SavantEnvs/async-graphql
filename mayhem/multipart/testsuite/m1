@@ -1,0 +1,14 @@
+--X
+Content-Disposition: form-data; name="operations"
+
+{"query":"{ add(a: 1, b: 2) }","variables":{"file":null}}
+--X
+Content-Disposition: form-data; name="map"
+
+{"0":["variables.file"]}
+--X
+Content-Disposition: form-data; name="0"; filename="a.txt"
+Content-Type: text/plain
+
+hello
+--X--

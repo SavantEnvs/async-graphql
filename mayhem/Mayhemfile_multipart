@@ -1,0 +1,9 @@
+project: savantenvs/async-graphql
+target: multipart
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/multipart/testsuite
+cmds:
+  - cmd: /mayhem/multipart
+    libfuzzer: true
+    timeout: 10

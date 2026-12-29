@@ -1,0 +1,1 @@
+{ items(n: 3, p: {x: 1, y: 2}) { id name tags color doubled } }

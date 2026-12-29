@@ -1,0 +1,4 @@
+{"type":"connection_init","payload":{}}
+{"id":"1","type":"start","payload":{"query":"subscription { counter(n: 2) }"}}
+{"id":"2","type":"start","payload":{"query":"{ add(a: 1, b: 2) }"}}
+{"id":"1","type":"stop"}

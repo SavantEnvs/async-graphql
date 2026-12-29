@@ -1,0 +1,9 @@
+project: savantenvs/async-graphql
+target: dynamic_execute
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dynamic_execute/testsuite
+cmds:
+  - cmd: /mayhem/dynamic_execute
+    libfuzzer: true
+    timeout: 10

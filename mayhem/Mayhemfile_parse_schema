@@ -1,0 +1,9 @@
+project: savantenvs/async-graphql
+target: parse_schema
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/parse_schema/testsuite
+cmds:
+  - cmd: /mayhem/parse_schema
+    libfuzzer: true
+    timeout: 10

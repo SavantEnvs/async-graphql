@@ -1,0 +1,2 @@
+mutation { point(p: {x: 1, y: 2}) }
+subscription { counter(n: 3) }

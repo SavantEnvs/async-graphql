@@ -1,0 +1,1 @@
+{ __type(name: "Item") { name fields { name type { name } } } }

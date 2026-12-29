@@ -1,0 +1,1 @@
+[{"query":"query($n: Int){ items(n: $n) { id } }","variables":{"n":2},"operationName":null},{"query":"{ echo(s: \"x\") }","extensions":{"a":1}}]

@@ -1,0 +1,10 @@
+schema { query: Query mutation: Mutation }
+"""doc"""
+type Query implements Node @key(fields: "id") { id: ID! items(n: Int = 2, p: Point): [Item!]! }
+interface Node { id: ID! }
+input Point { x: Int! y: Int label: String }
+enum Color { RED GREEN @deprecated(reason: "x") }
+union U = Query | Item
+scalar Date @specifiedBy(url: "u")
+directive @key(fields: String!) repeatable on OBJECT | INTERFACE
+extend type Query { more: Int }

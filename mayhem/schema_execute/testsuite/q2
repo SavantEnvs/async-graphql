@@ -1,0 +1,1 @@
+{ add(a: 1, b: 2) echo(s: "hi") float(f: 1.5) color(c: RED) }

@@ -1,0 +1,9 @@
+project: savantenvs/async-graphql
+target: value_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/value_json/testsuite
+cmds:
+  - cmd: /mayhem/value_json
+    libfuzzer: true
+    timeout: 10

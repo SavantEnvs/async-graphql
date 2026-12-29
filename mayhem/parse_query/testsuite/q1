@@ -1,0 +1,2 @@
+query Q($a: Int = 1, $c: [Color!]) @dir(x: 1) { items(n: $a, p: {x: 1, y: 2, label: "l"}) { id name ... on Item { tags } ...F } }
+fragment F on Item { color doubled(by: 1.5) }
